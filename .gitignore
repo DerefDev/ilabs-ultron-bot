@@ -1,0 +1,24 @@
+# Segreti
+.env
+TelegramBotAPI.txt
+
+# Dati runtime: utenti, chat_id, giri mansioni (creati dal bot)
+personeTotali.csv
+chatIds.csv
+amministratore.txt
+assegnatiOggi.txt
+lista*.txt
+ultimo*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*
