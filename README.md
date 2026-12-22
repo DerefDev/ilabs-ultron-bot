@@ -201,7 +201,7 @@ Da Telegram, il primo utente che esegue `/registrati` diventa amministratore.
 Servono tre processi sulla stessa macchina, tutti con la cartella del progetto come
 directory di lavoro.
 
-### Windows (Utilità di pianificazione)
+### Windows (Utilità di pianificazione) 
 
 1. Avviare `iLabsUltronBotRequests.py` come servizio in background (ad es. con
    [NSSM](https://nssm.cc/)).
